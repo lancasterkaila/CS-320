@@ -1,2 +1,15 @@
 # CS-320
 Software Testing, Automation QA
+
+
+
+Module 8 Journal Questions:
+
+1. How can I ensure that my code, program, or software is functional and secure?
+- While writing code, I have gotten into the habit of checking for typos/spelling errors frequently (after writing just 1-3 lines). Unit testing is also very helpful for testing small sections of code. Testing small sections as I continue to write code helps me to examine if and how things work so far, how any output would be displayed, and most importantly to see if there are any errors. Cathing errors is important to do as early as possible also, since they're much easier to fix the earlier they arr found. In a work setting, this is even more important because catching errors early would also save time and money. When it comes to keeping my code secure, I make sure I have methods to validate all of the imputs, throwing exceptions as necessary. During this class, examples of input validations include making sure that none of the fields were null, were not longer than a specific amount of characters (one field needed to be exactly 10 characters), and making sure that there were no objects created that had an identical ID as another object.
+
+2. How do I interpret user needs and incorporate them into a program?
+- I haven't yet had any real world experience in this part yet, but I believe listening carefully to the needs of a user and taking lots of notes would be an important first step. Follow up queations would also likely be necessary. If a user says that they would like their app to set appointments, I could ask something like "Would you also want to be able to update appointments once they are created, and what about an appointment should be allowed to be changed?" Once I have all my questions answered, then I can take those requirements and break them down further if need be. For example, I could assume that the user would want the code to not allow for two seperate contacts to have identical phone numbers, cause that wouldn't make sense. Therfore, I would add that to my list of requirements.
+
+3. How do I approach designing software?
+- What I usually like to do is determine what the overall main objective. l Then I create the class files (no code in the files yet, just the  creation of the class) that I believe I would need. Looking at the requirements, I then decide which classes will be used for which indivudual functions. From there, I then start making small snippets of code at a time while making sure to double check for typos every couple lines or so. I'll create ways to tests each little bit as soon as I can in order to make sure everything works before I move on the the next part of the code. I also add as many comments as I need to in order to make sure that I remember what portions of code is doing, or supposed to be doing, whatever the case may be, since I know it can sometimes be difficult or take a while to understand my code after a while of not working on it. Comments would also be even motr important in a work setting since often times multiple developers will work on one set of code
